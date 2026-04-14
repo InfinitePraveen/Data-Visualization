@@ -1,0 +1,6 @@
+date,sales,profit,customers,region,category
+2023-01-01,100,20,150,North,Electronics
+2023-01-02,150,35,200,South,Clothing
+2023-01-03,120,25,180,East,Electronics
+2023-01-04,180,45,220,West,Clothing
+2023-01-05,200,50,250,North,Electronics
